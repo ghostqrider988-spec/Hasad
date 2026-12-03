@@ -67,3 +67,6 @@ Prepare Documentation
 Update GitHub Repository
 Final Presentation
 Project Submission
+
+---
+Hasad (https://www.figma.com/design/KxD5ppRv7MqiqXWQF7nXz7/Hasad_APP?node-id=74-1369&t=I0jU3iCfmDM4vVGS-1)
